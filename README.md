@@ -107,13 +107,14 @@
 
 | 项目名称 | 简介 |
 | :--- | :--- |
+| **[Apps-Exhibition](https://github.com/Jacky088/apps_exhibition)** | 专为 WordPress 打造的 APP 应用作品展示插件 |
 | **[Goods-Exhibition](https://github.com/Jacky088/goods_exhibition)** | 精品好物与周边橱窗展示 WP 插件 |
 | **[Elegant-TOC](https://github.com/Jacky088/Elegant-TOC)** | 优雅的文章目录与大纲悬浮导航 WP 插件 |
 | **[Photo-Wall](https://github.com/Jacky088/photo-wall)** | 响应式个人摄影与精美图片墙 WP 插件 |
 | **[Flavor-Like](https://github.com/Jacky088/flavor-like)** | 现代化的轻量级点赞与互动 WP 组件 |
 | **[Post-Views](https://github.com/Jacky088/post-views)** | 高性能博客文章浏览量统计与计数服务 WP 组件 |
 | **[External-Link](https://github.com/Jacky088/External-Link)** | 功能完善的外链安全跳转 WP 插件 |
-| **[Apps-Exhibition](https://github.com/Jacky088/apps_exhibition)** | 专为 WordPress 打造的 APP 应用作品展示插件 |
+
 
 </details>
 
