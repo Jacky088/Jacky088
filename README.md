@@ -89,14 +89,14 @@
       <code>Vue</code> <code>HTML</code>
     </td>
     <td valign="top">
-      <b><a href="https://github.com/Jacky088/apps_exhibition">📱 Apps-Exhibition</a></b>
-      <img align="right" src="https://img.shields.io/github/stars/Jacky088/apps_exhibition?style=flat-square&logo=github&color=7000ff&labelColor=0d1117" />
+      <b><a href="https://github.com/Jacky088/Subrenew">🔔 SubRenew</a></b>
+      <img align="right" src="https://img.shields.io/github/stars/Jacky088/Subrenew?style=flat-square&logo=github&color=7000ff&labelColor=0d1117" />
       <br/>
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00b8d9,50:4d6bff,100:7000ff&height=2" width="500" height="2" />
       <br/><br/>
-      专为 WordPress 打造的 APP 应用作品展示插件。
+      轻量、自托管的订阅追踪与到期提醒系统。
       <br/><br/>
-      <code>React</code> <code>WordPress</code>
+      <code>Workers</code> <code>Hono</code>
     </td>
   </tr>
 </table>
@@ -113,7 +113,7 @@
 | **[Flavor-Like](https://github.com/Jacky088/flavor-like)** | 现代化的轻量级点赞与互动 WP 组件 |
 | **[Post-Views](https://github.com/Jacky088/post-views)** | 高性能博客文章浏览量统计与计数服务 WP 组件 |
 | **[External-Link](https://github.com/Jacky088/External-Link)** | 功能完善的外链安全跳转 WP 插件 |
-| **[SubRenew](https://github.com/Jacky088/Subrenew)** | 轻量、自托管的订阅追踪与到期提醒系统 |
+| **[Apps-Exhibition](https://github.com/Jacky088/apps_exhibition)** | 专为 WordPress 打造的 APP 应用作品展示插件 |
 
 </details>
 
