@@ -113,6 +113,7 @@
 | **[Flavor-Like](https://github.com/Jacky088/flavor-like)** | 现代化的轻量级点赞与互动 WP 组件 |
 | **[Post-Views](https://github.com/Jacky088/post-views)** | 高性能博客文章浏览量统计与计数服务 WP 组件 |
 | **[External-Link](https://github.com/Jacky088/External-Link)** | 功能完善的外链安全跳转 WP 插件 |
+| **[SubRenew](https://github.com/Jacky088/Subrenew)** | 轻量、自托管的订阅追踪与到期提醒系统 |
 
 </details>
 
